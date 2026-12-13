@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:11:33.624988+00:00",
+  "updated_at": "2026-12-13T20:32:21.600324+00:00",
   "sections": {
     "us_futures": {
       "label": "US Index Futures",
@@ -159,55 +159,55 @@
       "label": "Crypto",
       "rows": [
         {
-          "price": 47811.29,
-          "prev_close": 46930.45,
-          "change_1d_pct": 1.88,
-          "change_1w_pct": 0.86,
-          "change_ytd_pct": -46.12,
-          "pct_from_52w_high": -44.79,
+          "price": 47925.75,
+          "prev_close": 47602.06,
+          "change_1d_pct": 0.68,
+          "change_1w_pct": 1.33,
+          "change_ytd_pct": -45.99,
+          "pct_from_52w_high": -44.66,
           "high_52w": 86602.91,
           "sparkline": [
-            47297.52,
             50420.13,
             46876.63,
             46930.45,
-            47811.29
+            47602.06,
+            47925.75
           ],
           "ticker": "BTC-USD",
           "name": "Bitcoin"
         },
         {
-          "price": 1462.72,
-          "prev_close": 1448.63,
-          "change_1d_pct": 0.97,
-          "change_1w_pct": 1.43,
-          "change_ytd_pct": -51.25,
-          "pct_from_52w_high": -47.32,
+          "price": 1475.66,
+          "prev_close": 1457.71,
+          "change_1d_pct": 1.23,
+          "change_1w_pct": 3.28,
+          "change_ytd_pct": -50.82,
+          "pct_from_52w_high": -46.85,
           "high_52w": 2776.47,
           "sparkline": [
-            1428.83,
             1509.61,
             1448.06,
             1448.63,
-            1462.72
+            1457.71,
+            1475.66
           ],
           "ticker": "ETH-USD",
           "name": "Ethereum"
         },
         {
-          "price": 57.47,
-          "prev_close": 57.27,
-          "change_1d_pct": 0.34,
-          "change_1w_pct": -3.0,
-          "change_ytd_pct": -54.66,
-          "pct_from_52w_high": -52.92,
+          "price": 57.87,
+          "prev_close": 57.09,
+          "change_1d_pct": 1.37,
+          "change_1w_pct": -2.98,
+          "change_ytd_pct": -54.35,
+          "pct_from_52w_high": -52.59,
           "high_52w": 122.06,
           "sparkline": [
-            59.65,
             62.38,
             57.88,
             57.27,
-            57.47
+            57.09,
+            57.87
           ],
           "ticker": "SOL-USD",
           "name": "Solana"
@@ -236,11 +236,11 @@
           "name": "Gold"
         },
         {
-          "price": 43.29,
+          "price": 43.68,
           "prev_close": 43.9,
-          "change_1d_pct": -1.39,
-          "change_1w_pct": -5.23,
-          "change_ytd_pct": -38.64,
+          "change_1d_pct": -0.5,
+          "change_1w_pct": -4.38,
+          "change_ytd_pct": -38.09,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -248,17 +248,17 @@
             44.92,
             45.47,
             43.9,
-            43.29
+            43.68
           ],
           "ticker": "SI=F",
           "name": "Silver"
         },
         {
-          "price": 5.39,
+          "price": 5.46,
           "prev_close": 5.47,
-          "change_1d_pct": -1.57,
-          "change_1w_pct": -3.39,
-          "change_ytd_pct": -4.45,
+          "change_1d_pct": -0.2,
+          "change_1w_pct": -2.04,
+          "change_ytd_pct": -3.12,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -266,7 +266,7 @@
             5.5,
             5.58,
             5.47,
-            5.39
+            5.46
           ],
           "ticker": "HG=F",
           "name": "Copper"
@@ -295,11 +295,11 @@
           "name": "Crude Oil (WTI)"
         },
         {
-          "price": 84.77,
+          "price": 83.04,
           "prev_close": 90.18,
-          "change_1d_pct": -6.0,
-          "change_1w_pct": -7.49,
-          "change_ytd_pct": 39.54,
+          "change_1d_pct": -7.92,
+          "change_1w_pct": -9.37,
+          "change_ytd_pct": 36.69,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -307,7 +307,7 @@
             90.75,
             89.7,
             90.18,
-            84.77
+            83.04
           ],
           "ticker": "BZ=F",
           "name": "Brent Crude"
