@@ -1,77 +1,77 @@
 {
-  "updated_at": "2026-12-21T13:43:45.488525+00:00",
+  "updated_at": "2026-12-22T13:06:37.494362+00:00",
   "sections": {
     "us_futures": {
       "label": "US Index Futures",
       "rows": [
         {
-          "price": 7411.5,
-          "prev_close": 7215.06,
-          "change_1d_pct": 2.72,
-          "change_1w_pct": 6.0,
-          "change_ytd_pct": 7.41,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 7381.5,
+          "prev_close": 7414.75,
+          "change_1d_pct": -0.45,
+          "change_1w_pct": 6.99,
+          "change_ytd_pct": 6.97,
+          "pct_from_52w_high": -6.25,
+          "high_52w": 7874.0,
           "sparkline": [
-            6899.0,
             6972.25,
             7196.25,
             7215.06,
-            7411.5
+            7414.75,
+            7381.5
           ],
           "ticker": "ES=F",
           "name": "S&P 500 Futures"
         },
         {
-          "price": 28238.75,
-          "prev_close": 27370.68,
-          "change_1d_pct": 3.17,
-          "change_1w_pct": 8.66,
-          "change_ytd_pct": 11.24,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 27781.5,
+          "prev_close": 28177.5,
+          "change_1d_pct": -1.41,
+          "change_1w_pct": 7.9,
+          "change_ytd_pct": 9.44,
+          "pct_from_52w_high": -11.76,
+          "high_52w": 31483.25,
           "sparkline": [
-            25748.5,
             26249.0,
             27385.75,
             27370.68,
-            28238.75
+            28177.5,
+            27781.5
           ],
           "ticker": "NQ=F",
           "name": "Nasdaq 100 Futures"
         },
         {
-          "price": 50228.0,
-          "prev_close": 49524.0,
-          "change_1d_pct": 1.42,
-          "change_1w_pct": 3.44,
+          "price": 50229.0,
+          "prev_close": 50207.0,
+          "change_1d_pct": 0.04,
+          "change_1w_pct": 5.18,
           "change_ytd_pct": 3.32,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "pct_from_52w_high": -7.83,
+          "high_52w": 54494.0,
           "sparkline": [
-            47757.0,
             47936.0,
             48970.0,
             49524.0,
-            50228.0
+            50207.0,
+            50229.0
           ],
           "ticker": "YM=F",
           "name": "Dow Futures"
         },
         {
-          "price": 2717.0,
-          "prev_close": 2651.13,
-          "change_1d_pct": 2.48,
-          "change_1w_pct": 3.58,
-          "change_ytd_pct": 7.71,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 2706.8,
+          "prev_close": 2717.1,
+          "change_1d_pct": -0.38,
+          "change_1w_pct": 4.57,
+          "change_ytd_pct": 7.31,
+          "pct_from_52w_high": -11.97,
+          "high_52w": 3074.9,
           "sparkline": [
-            2588.6,
             2607.0,
             2670.6,
             2651.13,
-            2717.0
+            2717.1,
+            2706.8
           ],
           "ticker": "RTY=F",
           "name": "Russell 2000 Futures"
@@ -82,55 +82,55 @@
       "label": "Volatility & Dollar",
       "rows": [
         {
-          "price": 17.38,
-          "prev_close": 17.39,
-          "change_1d_pct": -0.06,
-          "change_1w_pct": -29.38,
-          "change_ytd_pct": 19.78,
-          "pct_from_52w_high": -51.57,
+          "price": 17.87,
+          "prev_close": 17.0,
+          "change_1d_pct": 5.12,
+          "change_1w_pct": -29.65,
+          "change_ytd_pct": 23.16,
+          "pct_from_52w_high": -50.21,
           "high_52w": 35.89,
           "sparkline": [
-            25.4,
             23.77,
             20.38,
             17.39,
-            17.38
+            17.0,
+            17.87
           ],
           "ticker": "^VIX",
           "name": "VIX"
         },
         {
-          "price": 20.29,
-          "prev_close": 22.01,
-          "change_1d_pct": -7.81,
-          "change_1w_pct": -16.23,
-          "change_ytd_pct": 12.6,
+          "price": 19.89,
+          "prev_close": 20.29,
+          "change_1d_pct": -1.97,
+          "change_1w_pct": -20.63,
+          "change_ytd_pct": 10.38,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            25.06,
             25.83,
             24.51,
             22.01,
-            20.29
+            20.29,
+            19.89
           ],
           "ticker": "^VIX3M",
           "name": "VIX3M"
         },
         {
-          "price": 106.19,
-          "prev_close": 106.29,
-          "change_1d_pct": -0.1,
-          "change_1w_pct": 0.25,
-          "change_ytd_pct": 7.89,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 106.21,
+          "prev_close": 106.16,
+          "change_1d_pct": 0.05,
+          "change_1w_pct": 0.46,
+          "change_ytd_pct": 7.92,
+          "pct_from_52w_high": -0.38,
+          "high_52w": 106.62,
           "sparkline": [
-            105.72,
             106.62,
             106.05,
             106.29,
-            106.19
+            106.16,
+            106.21
           ],
           "ticker": "DX-Y.NYB",
           "name": "DXY (US Dollar Index)"
@@ -138,14 +138,14 @@
         {
           "price": 1.07,
           "prev_close": 1.07,
-          "change_1d_pct": -0.25,
-          "change_1w_pct": -0.75,
-          "change_ytd_pct": -8.9,
-          "pct_from_52w_high": -10.93,
+          "change_1d_pct": 0.13,
+          "change_1w_pct": -0.46,
+          "change_ytd_pct": -8.99,
+          "pct_from_52w_high": -11.01,
           "high_52w": 1.2,
           "sparkline": [
-            1.07,
             1.08,
+            1.07,
             1.07,
             1.07,
             1.07
@@ -159,55 +159,55 @@
       "label": "Crypto",
       "rows": [
         {
-          "price": 45047.2,
-          "prev_close": 46406.33,
-          "change_1d_pct": -2.93,
-          "change_1w_pct": 2.41,
-          "change_ytd_pct": -49.23,
-          "pct_from_52w_high": -47.98,
+          "price": 45151.24,
+          "prev_close": 44984.32,
+          "change_1d_pct": 0.37,
+          "change_1w_pct": 0.85,
+          "change_ytd_pct": -49.12,
+          "pct_from_52w_high": -47.86,
           "high_52w": 86602.91,
           "sparkline": [
-            44772.54,
             45702.83,
             47046.84,
             46406.33,
-            45047.2
+            44984.32,
+            45151.24
           ],
           "ticker": "BTC-USD",
           "name": "Bitcoin"
         },
         {
-          "price": 1483.44,
-          "prev_close": 1540.16,
-          "change_1d_pct": -3.68,
-          "change_1w_pct": 9.17,
-          "change_ytd_pct": -50.56,
-          "pct_from_52w_high": -46.57,
+          "price": 1463.55,
+          "prev_close": 1485.67,
+          "change_1d_pct": -1.49,
+          "change_1w_pct": 1.97,
+          "change_ytd_pct": -51.22,
+          "pct_from_52w_high": -47.29,
           "high_52w": 2776.47,
           "sparkline": [
-            1435.24,
             1514.79,
             1563.36,
             1540.16,
-            1483.44
+            1485.67,
+            1463.55
           ],
           "ticker": "ETH-USD",
           "name": "Ethereum"
         },
         {
-          "price": 57.61,
-          "prev_close": 59.44,
-          "change_1d_pct": -3.08,
-          "change_1w_pct": 6.38,
-          "change_ytd_pct": -54.55,
-          "pct_from_52w_high": -52.8,
+          "price": 57.06,
+          "prev_close": 58.01,
+          "change_1d_pct": -1.63,
+          "change_1w_pct": 1.92,
+          "change_ytd_pct": -54.99,
+          "pct_from_52w_high": -53.25,
           "high_52w": 122.06,
           "sparkline": [
-            55.99,
             57.69,
             60.28,
             59.44,
-            57.61
+            58.01,
+            57.06
           ],
           "ticker": "SOL-USD",
           "name": "Solana"
@@ -218,55 +218,55 @@
       "label": "Precious & Base Metals",
       "rows": [
         {
-          "price": 3653.2,
-          "prev_close": 3677.9,
-          "change_1d_pct": -0.67,
-          "change_1w_pct": -0.99,
-          "change_ytd_pct": -15.62,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 3589.4,
+          "prev_close": 3635.9,
+          "change_1d_pct": -1.28,
+          "change_1w_pct": -3.98,
+          "change_ytd_pct": -17.1,
+          "pct_from_52w_high": -32.51,
+          "high_52w": 5318.4,
           "sparkline": [
-            3738.1,
             3638.8,
             3734.6,
             3677.9,
-            3653.2
+            3635.9,
+            3589.4
           ],
           "ticker": "GC=F",
           "name": "Gold"
         },
         {
-          "price": 42.79,
-          "prev_close": 42.75,
-          "change_1d_pct": 0.11,
-          "change_1w_pct": 2.55,
-          "change_ytd_pct": -39.35,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 40.99,
+          "prev_close": 41.92,
+          "change_1d_pct": -2.24,
+          "change_1w_pct": -4.55,
+          "change_ytd_pct": -41.91,
+          "pct_from_52w_high": -64.39,
+          "high_52w": 115.08,
           "sparkline": [
-            42.94,
             41.38,
             43.32,
             42.75,
-            42.79
+            41.92,
+            40.99
           ],
           "ticker": "SI=F",
           "name": "Silver"
         },
         {
-          "price": 5.49,
-          "prev_close": 5.38,
-          "change_1d_pct": 1.99,
-          "change_1w_pct": 4.87,
-          "change_ytd_pct": -2.66,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 5.43,
+          "prev_close": 5.42,
+          "change_1d_pct": 0.26,
+          "change_1w_pct": 3.56,
+          "change_ytd_pct": -3.72,
+          "pct_from_52w_high": -20.19,
+          "high_52w": 6.8,
           "sparkline": [
-            5.24,
             5.22,
             5.41,
             5.38,
-            5.49
+            5.42,
+            5.43
           ],
           "ticker": "HG=F",
           "name": "Copper"
@@ -277,55 +277,55 @@
       "label": "Energy Commodities",
       "rows": [
         {
-          "price": 81.4,
-          "prev_close": 81.25,
-          "change_1d_pct": 0.18,
-          "change_1w_pct": 5.01,
-          "change_ytd_pct": 42.01,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 83.41,
+          "prev_close": 81.94,
+          "change_1d_pct": 1.79,
+          "change_1w_pct": 9.63,
+          "change_ytd_pct": 45.52,
+          "pct_from_52w_high": -26.15,
+          "high_52w": 112.95,
           "sparkline": [
-            76.08,
             78.34,
             81.51,
             81.25,
-            81.4
+            81.94,
+            83.41
           ],
           "ticker": "CL=F",
           "name": "Crude Oil (WTI)"
         },
         {
-          "price": 88.44,
-          "prev_close": 90.02,
-          "change_1d_pct": -1.76,
-          "change_1w_pct": 4.32,
-          "change_ytd_pct": 45.58,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 90.49,
+          "prev_close": 90.61,
+          "change_1d_pct": -0.13,
+          "change_1w_pct": 8.8,
+          "change_ytd_pct": 48.95,
+          "pct_from_52w_high": -23.54,
+          "high_52w": 118.35,
           "sparkline": [
-            83.17,
             86.18,
             89.66,
             90.02,
-            88.44
+            90.61,
+            90.49
           ],
           "ticker": "BZ=F",
           "name": "Brent Crude"
         },
         {
-          "price": 3.5,
-          "prev_close": 3.57,
-          "change_1d_pct": -1.96,
-          "change_1w_pct": -11.12,
-          "change_ytd_pct": -3.23,
-          "pct_from_52w_high": null,
-          "high_52w": null,
+          "price": 3.58,
+          "prev_close": 3.5,
+          "change_1d_pct": 2.43,
+          "change_1w_pct": -6.96,
+          "change_ytd_pct": -0.94,
+          "pct_from_52w_high": -51.96,
+          "high_52w": 7.46,
           "sparkline": [
-            3.85,
             3.9,
             3.61,
             3.57,
-            3.5
+            3.5,
+            3.58
           ],
           "ticker": "NG=F",
           "name": "Natural Gas"
@@ -338,9 +338,9 @@
         {
           "price": 4.3,
           "prev_close": 4.29,
-          "change_1d_pct": 0.12,
-          "change_1w_pct": 0.75,
-          "change_ytd_pct": 21.57,
+          "change_1d_pct": 0.3,
+          "change_1w_pct": 0.94,
+          "change_ytd_pct": 21.79,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -356,9 +356,9 @@
         {
           "price": 4.85,
           "prev_close": 4.82,
-          "change_1d_pct": 0.56,
-          "change_1w_pct": 2.98,
-          "change_ytd_pct": 29.58,
+          "change_1d_pct": 0.75,
+          "change_1w_pct": 3.17,
+          "change_ytd_pct": 29.82,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -374,9 +374,9 @@
         {
           "price": 5.01,
           "prev_close": 4.98,
-          "change_1d_pct": 0.56,
-          "change_1w_pct": 3.05,
-          "change_ytd_pct": 19.58,
+          "change_1d_pct": 0.62,
+          "change_1w_pct": 3.11,
+          "change_ytd_pct": 19.66,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -392,9 +392,9 @@
         {
           "price": 5.4,
           "prev_close": 5.37,
-          "change_1d_pct": 0.54,
-          "change_1w_pct": 3.03,
-          "change_ytd_pct": 11.04,
+          "change_1d_pct": 0.5,
+          "change_1w_pct": 3.0,
+          "change_ytd_pct": 11.0,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -413,145 +413,145 @@
       "label": "Global Market Indices",
       "rows": [
         {
-          "price": 7301.33,
-          "prev_close": 7196.6,
-          "change_1d_pct": 1.46,
-          "change_1w_pct": 3.33,
-          "change_ytd_pct": 6.46,
+          "price": 7349.16,
+          "prev_close": 7301.33,
+          "change_1d_pct": 0.66,
+          "change_1w_pct": 5.22,
+          "change_ytd_pct": 7.15,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            6984.58,
             6893.46,
             6974.08,
             7196.6,
-            7301.33
+            7301.33,
+            7349.16
           ],
           "ticker": "^GSPC",
           "name": "S&P 500"
         },
         {
-          "price": 27826.76,
-          "prev_close": 27406.29,
-          "change_1d_pct": 1.53,
-          "change_1w_pct": 5.75,
-          "change_ytd_pct": 10.4,
+          "price": 27897.92,
+          "prev_close": 27826.76,
+          "change_1d_pct": 0.26,
+          "change_1w_pct": 7.5,
+          "change_ytd_pct": 10.68,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            25951.63,
             25728.48,
             26252.68,
             27406.29,
-            27826.76
+            27826.76,
+            27897.92
           ],
           "ticker": "^NDX",
           "name": "Nasdaq 100"
         },
         {
-          "price": 49574.63,
-          "prev_close": 48973.79,
-          "change_1d_pct": 1.23,
-          "change_1w_pct": 1.19,
-          "change_ytd_pct": 2.46,
+          "price": 49799.83,
+          "prev_close": 49574.63,
+          "change_1d_pct": 0.45,
+          "change_1w_pct": 2.68,
+          "change_ytd_pct": 2.93,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            48499.55,
             47713.51,
             47916.42,
             48973.79,
-            49574.63
+            49574.63,
+            49799.83
           ],
           "ticker": "^DJI",
           "name": "Dow Jones"
         },
         {
-          "price": 2687.17,
-          "prev_close": 2667.86,
-          "change_1d_pct": 0.72,
-          "change_1w_pct": 1.55,
-          "change_ytd_pct": 7.13,
+          "price": 2695.66,
+          "prev_close": 2687.17,
+          "change_1d_pct": 0.32,
+          "change_1w_pct": 2.87,
+          "change_ytd_pct": 7.47,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            2620.58,
             2585.55,
             2606.77,
             2667.86,
-            2687.17
+            2687.17,
+            2695.66
           ],
           "ticker": "^RUT",
           "name": "Russell 2000"
         },
         {
-          "price": 22214.8,
-          "prev_close": 22006.64,
-          "change_1d_pct": 0.95,
-          "change_1w_pct": -0.53,
-          "change_ytd_pct": -15.66,
+          "price": 22230.68,
+          "prev_close": 22214.8,
+          "change_1d_pct": 0.07,
+          "change_1w_pct": 0.47,
+          "change_ytd_pct": -15.6,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            22126.36,
             21956.81,
             21872.67,
             22006.64,
-            22214.8
+            22214.8,
+            22230.68
           ],
           "ticker": "^HSI",
           "name": "Hang Seng"
         },
         {
-          "price": 61438.76,
-          "prev_close": 60482.35,
-          "change_1d_pct": 1.58,
-          "change_1w_pct": 4.7,
-          "change_ytd_pct": 18.53,
+          "price": 61013.6,
+          "prev_close": 61438.76,
+          "change_1d_pct": -0.69,
+          "change_1w_pct": 4.84,
+          "change_ytd_pct": 17.71,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            58198.21,
             58033.11,
             59765.96,
             60482.35,
-            61438.76
+            61438.76,
+            61013.6
           ],
           "ticker": "^N225",
           "name": "Nikkei 225"
         },
         {
-          "price": 10724.65,
-          "prev_close": 10684.8,
-          "change_1d_pct": 0.37,
-          "change_1w_pct": -0.31,
-          "change_ytd_pct": 7.77,
-          "pct_from_52w_high": -2.31,
+          "price": 10784.24,
+          "prev_close": 10753.5,
+          "change_1d_pct": 0.29,
+          "change_1w_pct": 1.69,
+          "change_ytd_pct": 8.37,
+          "pct_from_52w_high": -1.77,
           "high_52w": 10978.2,
           "sparkline": [
-            10604.9,
             10496.6,
             10596.3,
             10684.8,
-            10724.65
+            10753.5,
+            10784.24
           ],
           "ticker": "^FTSE",
           "name": "FTSE 100"
         },
         {
-          "price": 25791.32,
-          "prev_close": 25464.88,
-          "change_1d_pct": 1.28,
-          "change_1w_pct": 1.71,
-          "change_ytd_pct": 5.1,
-          "pct_from_52w_high": -3.66,
+          "price": 25910.27,
+          "prev_close": 25786.97,
+          "change_1d_pct": 0.48,
+          "change_1w_pct": 3.06,
+          "change_ytd_pct": 5.59,
+          "pct_from_52w_high": -3.22,
           "high_52w": 26771.88,
           "sparkline": [
-            25141.77,
             24823.37,
             25175.51,
             25464.88,
-            25791.32
+            25786.97,
+            25910.27
           ],
           "ticker": "^GDAXI",
           "name": "DAX"
@@ -562,109 +562,109 @@
       "label": "Major ETFs",
       "rows": [
         {
-          "price": 727.39,
-          "prev_close": 716.8,
-          "change_1d_pct": 1.48,
-          "change_1w_pct": 3.47,
-          "change_ytd_pct": 7.65,
+          "price": 731.48,
+          "prev_close": 727.39,
+          "change_1d_pct": 0.56,
+          "change_1w_pct": 5.22,
+          "change_ytd_pct": 8.26,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            695.16,
             686.33,
             693.89,
             716.8,
-            727.39
+            727.39,
+            731.48
           ],
           "ticker": "SPY",
           "name": "SPDR S&P 500"
         },
         {
-          "price": 677.9,
-          "prev_close": 667.39,
-          "change_1d_pct": 1.57,
-          "change_1w_pct": 5.83,
-          "change_ytd_pct": 10.94,
+          "price": 677.99,
+          "prev_close": 676.72,
+          "change_1d_pct": 0.19,
+          "change_1w_pct": 7.5,
+          "change_ytd_pct": 11.15,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            631.8,
-            626.53,
-            638.94,
-            667.39,
-            677.9
+            625.44,
+            637.83,
+            666.23,
+            676.72,
+            677.99
           ],
           "ticker": "QQQ",
           "name": "Invesco Nasdaq 100"
         },
         {
-          "price": 266.81,
-          "prev_close": 264.92,
-          "change_1d_pct": 0.71,
-          "change_1w_pct": 1.76,
-          "change_ytd_pct": 8.41,
+          "price": 267.59,
+          "prev_close": 266.81,
+          "change_1d_pct": 0.29,
+          "change_1w_pct": 2.97,
+          "change_ytd_pct": 8.73,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            259.87,
             256.57,
             258.54,
             264.92,
-            266.81
+            266.81,
+            267.59
           ],
           "ticker": "IWM",
           "name": "iShares Russell 2000"
         },
         {
-          "price": 495.34,
-          "prev_close": 489.09,
-          "change_1d_pct": 1.28,
-          "change_1w_pct": 1.28,
-          "change_ytd_pct": 3.92,
+          "price": 497.38,
+          "prev_close": 495.34,
+          "change_1d_pct": 0.41,
+          "change_1w_pct": 2.73,
+          "change_ytd_pct": 4.35,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            484.18,
             476.45,
             478.32,
             489.09,
-            495.34
+            495.34,
+            497.38
           ],
           "ticker": "DIA",
           "name": "SPDR Dow Jones"
         },
         {
-          "price": 333.99,
-          "prev_close": 339.19,
-          "change_1d_pct": -1.53,
-          "change_1w_pct": -2.0,
-          "change_ytd_pct": -16.14,
+          "price": 331.29,
+          "prev_close": 333.99,
+          "change_1d_pct": -0.81,
+          "change_1w_pct": -1.21,
+          "change_ytd_pct": -16.82,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            335.36,
             339.13,
             335.09,
             339.19,
-            333.99
+            333.99,
+            331.29
           ],
           "ticker": "GLD",
           "name": "SPDR Gold"
         },
         {
-          "price": 80.34,
-          "prev_close": 80.25,
-          "change_1d_pct": 0.11,
-          "change_1w_pct": -1.36,
-          "change_ytd_pct": -3.29,
+          "price": 79.98,
+          "prev_close": 80.34,
+          "change_1d_pct": -0.45,
+          "change_1w_pct": -2.47,
+          "change_ytd_pct": -3.72,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            82.01,
             82.0,
             81.31,
             80.25,
-            80.34
+            80.34,
+            79.98
           ],
           "ticker": "TLT",
           "name": "iShares 20Y Treasury"
@@ -675,199 +675,199 @@
       "label": "S&P 500 Sectors",
       "rows": [
         {
-          "price": 168.27,
-          "prev_close": 165.48,
-          "change_1d_pct": 1.69,
-          "change_1w_pct": 7.82,
-          "change_ytd_pct": 17.03,
+          "price": 168.59,
+          "prev_close": 168.01,
+          "change_1d_pct": 0.34,
+          "change_1w_pct": 10.22,
+          "change_ytd_pct": 17.43,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            153.19,
-            152.0,
-            156.54,
-            165.48,
-            168.27
+            151.77,
+            156.3,
+            165.23,
+            168.01,
+            168.59
           ],
           "ticker": "XLK",
           "name": "Technology"
         },
         {
-          "price": 54.91,
-          "prev_close": 54.25,
-          "change_1d_pct": 1.22,
-          "change_1w_pct": 1.1,
-          "change_ytd_pct": 1.19,
+          "price": 54.95,
+          "prev_close": 54.7,
+          "change_1d_pct": 0.46,
+          "change_1w_pct": 2.8,
+          "change_ytd_pct": 1.65,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            53.66,
-            52.81,
-            53.17,
-            54.25,
-            54.91
+            52.61,
+            52.96,
+            54.04,
+            54.7,
+            54.95
           ],
           "ticker": "XLF",
           "name": "Financials"
         },
         {
-          "price": 178.04,
-          "prev_close": 177.8,
-          "change_1d_pct": 0.13,
-          "change_1w_pct": -0.79,
-          "change_ytd_pct": 15.91,
+          "price": 178.06,
+          "prev_close": 177.33,
+          "change_1d_pct": 0.41,
+          "change_1w_pct": 0.21,
+          "change_ytd_pct": 16.39,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            178.4,
-            175.89,
-            176.34,
-            177.8,
-            178.04
+            175.18,
+            175.63,
+            177.09,
+            177.33,
+            178.06
           ],
           "ticker": "XLV",
           "name": "Health Care"
         },
         {
-          "price": 60.05,
-          "prev_close": 58.69,
-          "change_1d_pct": 2.32,
-          "change_1w_pct": 2.09,
-          "change_ytd_pct": 34.15,
+          "price": 60.55,
+          "prev_close": 59.65,
+          "change_1d_pct": 1.51,
+          "change_1w_pct": 4.59,
+          "change_ytd_pct": 36.17,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            58.28,
-            56.96,
-            57.19,
-            58.69,
-            60.05
+            56.58,
+            56.81,
+            58.3,
+            59.65,
+            60.55
           ],
           "ticker": "XLE",
           "name": "Energy"
         },
         {
-          "price": 165.98,
-          "prev_close": 163.64,
-          "change_1d_pct": 1.43,
-          "change_1w_pct": 1.5,
-          "change_ytd_pct": 5.9,
+          "price": 166.75,
+          "prev_close": 165.43,
+          "change_1d_pct": 0.79,
+          "change_1w_pct": 3.18,
+          "change_ytd_pct": 6.74,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            162.15,
-            159.19,
-            160.12,
-            163.64,
-            165.98
+            158.67,
+            159.59,
+            163.1,
+            165.43,
+            166.75
           ],
           "ticker": "XLI",
           "name": "Industrials"
         },
         {
-          "price": 113.99,
-          "prev_close": 111.12,
-          "change_1d_pct": 2.58,
-          "change_1w_pct": 2.71,
-          "change_ytd_pct": -1.6,
+          "price": 115.23,
+          "prev_close": 113.62,
+          "change_1d_pct": 1.42,
+          "change_1w_pct": 6.21,
+          "change_ytd_pct": -0.21,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            108.85,
-            108.01,
-            108.8,
-            111.12,
-            113.99
+            107.66,
+            108.45,
+            110.76,
+            113.62,
+            115.23
           ],
           "ticker": "XLC",
           "name": "Communication Services"
         },
         {
-          "price": 117.67,
-          "prev_close": 115.36,
-          "change_1d_pct": 2.0,
-          "change_1w_pct": 2.08,
-          "change_ytd_pct": 0.04,
+          "price": 117.54,
+          "prev_close": 117.4,
+          "change_1d_pct": 0.12,
+          "change_1w_pct": 2.06,
+          "change_ytd_pct": 0.16,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            115.43,
-            113.66,
-            113.33,
-            115.36,
-            117.67
+            113.4,
+            113.07,
+            115.09,
+            117.4,
+            117.54
           ],
           "ticker": "XLY",
           "name": "Consumer Discretionary"
         },
         {
-          "price": 89.14,
-          "prev_close": 88.02,
-          "change_1d_pct": 1.27,
-          "change_1w_pct": -0.16,
-          "change_ytd_pct": 16.95,
+          "price": 87.26,
+          "prev_close": 88.25,
+          "change_1d_pct": -1.12,
+          "change_1w_pct": -1.02,
+          "change_ytd_pct": 15.64,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            89.05,
-            87.9,
-            87.72,
-            88.02,
-            89.14
+            87.02,
+            86.84,
+            87.14,
+            88.25,
+            87.26
           ],
           "ticker": "XLP",
           "name": "Consumer Staples"
         },
         {
-          "price": 48.96,
-          "prev_close": 48.47,
-          "change_1d_pct": 1.01,
-          "change_1w_pct": -1.81,
-          "change_ytd_pct": 7.52,
+          "price": 48.85,
+          "prev_close": 48.56,
+          "change_1d_pct": 0.6,
+          "change_1w_pct": 0.31,
+          "change_ytd_pct": 8.17,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            49.1,
-            48.0,
-            47.94,
-            48.47,
-            48.96
+            47.61,
+            47.55,
+            48.07,
+            48.56,
+            48.85
           ],
           "ticker": "XLB",
           "name": "Materials"
         },
         {
-          "price": 44.3,
-          "prev_close": 44.21,
-          "change_1d_pct": 0.2,
-          "change_1w_pct": 1.68,
-          "change_ytd_pct": 12.35,
+          "price": 43.94,
+          "prev_close": 43.87,
+          "change_1d_pct": 0.15,
+          "change_1w_pct": 1.9,
+          "change_ytd_pct": 12.52,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            43.54,
-            43.51,
-            43.76,
-            44.21,
-            44.3
+            43.09,
+            43.34,
+            43.78,
+            43.87,
+            43.94
           ],
           "ticker": "XLRE",
           "name": "Real Estate"
         },
         {
-          "price": 42.97,
-          "prev_close": 42.72,
-          "change_1d_pct": 0.59,
-          "change_1w_pct": 2.77,
-          "change_ytd_pct": 1.59,
+          "price": 42.84,
+          "prev_close": 42.62,
+          "change_1d_pct": 0.52,
+          "change_1w_pct": 2.47,
+          "change_ytd_pct": 2.12,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            42.15,
-            41.89,
-            41.96,
-            42.72,
-            42.97
+            41.55,
+            41.62,
+            42.37,
+            42.62,
+            42.84
           ],
           "ticker": "XLU",
           "name": "Utilities"
@@ -878,181 +878,181 @@
       "label": "Thematic ETFs",
       "rows": [
         {
-          "price": 76.7,
-          "prev_close": 74.97,
-          "change_1d_pct": 2.31,
-          "change_1w_pct": 10.69,
-          "change_ytd_pct": -2.06,
+          "price": 77.5,
+          "prev_close": 76.7,
+          "change_1d_pct": 1.04,
+          "change_1w_pct": 12.12,
+          "change_ytd_pct": -1.03,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            69.12,
             69.44,
             71.04,
             74.97,
-            76.7
+            76.7,
+            77.5
           ],
           "ticker": "ARKK",
           "name": "ARK Innovation"
         },
         {
-          "price": 148.74,
-          "prev_close": 148.78,
-          "change_1d_pct": -0.03,
-          "change_1w_pct": 11.38,
-          "change_ytd_pct": 42.72,
+          "price": 147.52,
+          "prev_close": 148.74,
+          "change_1d_pct": -0.82,
+          "change_1w_pct": 14.21,
+          "change_ytd_pct": 41.54,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            129.16,
             128.4,
             136.84,
             148.78,
-            148.74
+            148.74,
+            147.52
           ],
           "ticker": "SOXX",
           "name": "iShares Semiconductor"
         },
         {
-          "price": 158.43,
-          "prev_close": 160.52,
-          "change_1d_pct": -1.3,
-          "change_1w_pct": 1.34,
-          "change_ytd_pct": 30.5,
+          "price": 158.12,
+          "prev_close": 158.43,
+          "change_1d_pct": -0.2,
+          "change_1w_pct": 1.43,
+          "change_ytd_pct": 30.25,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            155.89,
             155.01,
             156.5,
             160.52,
-            158.43
+            158.43,
+            158.12
           ],
           "ticker": "XBI",
           "name": "SPDR Biotech"
         },
         {
-          "price": 116.36,
-          "prev_close": 111.6,
-          "change_1d_pct": 4.27,
-          "change_1w_pct": 9.69,
-          "change_ytd_pct": 65.16,
+          "price": 118.0,
+          "prev_close": 116.36,
+          "change_1d_pct": 1.41,
+          "change_1w_pct": 12.37,
+          "change_ytd_pct": 67.49,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            105.01,
             106.77,
             108.51,
             111.6,
-            116.36
+            116.36,
+            118.0
           ],
           "ticker": "CIBR",
           "name": "First Trust Cybersecurity"
         },
         {
-          "price": 31.06,
-          "prev_close": 30.96,
-          "change_1d_pct": 0.32,
-          "change_1w_pct": 4.86,
-          "change_ytd_pct": -15.35,
+          "price": 31.62,
+          "prev_close": 31.06,
+          "change_1d_pct": 1.8,
+          "change_1w_pct": 7.55,
+          "change_ytd_pct": -13.82,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            29.4,
             29.34,
             29.8,
             30.96,
-            31.06
+            31.06,
+            31.62
           ],
           "ticker": "BOTZ",
           "name": "Global Robotics & AI"
         },
         {
-          "price": 14.89,
-          "prev_close": 14.92,
-          "change_1d_pct": -0.2,
-          "change_1w_pct": 3.83,
-          "change_ytd_pct": -12.33,
+          "price": 14.93,
+          "prev_close": 14.89,
+          "change_1d_pct": 0.27,
+          "change_1w_pct": 3.89,
+          "change_ytd_pct": -12.1,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            14.37,
             14.32,
             14.51,
             14.92,
-            14.89
+            14.89,
+            14.93
           ],
           "ticker": "ICLN",
           "name": "iShares Clean Energy"
         },
         {
-          "price": 55.65,
-          "prev_close": 55.97,
-          "change_1d_pct": -0.57,
-          "change_1w_pct": 2.41,
-          "change_ytd_pct": -15.66,
+          "price": 56.27,
+          "prev_close": 55.65,
+          "change_1d_pct": 1.11,
+          "change_1w_pct": 4.13,
+          "change_ytd_pct": -14.72,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            54.04,
             53.89,
             54.82,
             55.97,
-            55.65
+            55.65,
+            56.27
           ],
           "ticker": "LIT",
           "name": "Global Lithium & Battery"
         },
         {
-          "price": 71.23,
-          "prev_close": 70.75,
-          "change_1d_pct": 0.68,
-          "change_1w_pct": 6.94,
-          "change_ytd_pct": 0.74,
+          "price": 72.61,
+          "prev_close": 71.23,
+          "change_1d_pct": 1.94,
+          "change_1w_pct": 10.12,
+          "change_ytd_pct": 2.69,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            65.94,
             65.66,
             67.69,
             70.75,
-            71.23
+            71.23,
+            72.61
           ],
           "ticker": "ROBO",
           "name": "Robo Global Robotics"
         },
         {
-          "price": 149.29,
-          "prev_close": 142.35,
-          "change_1d_pct": 4.88,
-          "change_1w_pct": 10.15,
-          "change_ytd_pct": 88.28,
+          "price": 150.75,
+          "prev_close": 149.29,
+          "change_1d_pct": 0.98,
+          "change_1w_pct": 12.31,
+          "change_ytd_pct": 90.12,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            134.23,
             136.86,
             139.01,
             142.35,
-            149.29
+            149.29,
+            150.75
           ],
           "ticker": "HACK",
           "name": "ETFMG Cybersecurity"
         },
         {
-          "price": 169.85,
-          "prev_close": 166.49,
-          "change_1d_pct": 2.02,
-          "change_1w_pct": -0.11,
-          "change_ytd_pct": 14.14,
+          "price": 171.13,
+          "prev_close": 169.85,
+          "change_1d_pct": 0.75,
+          "change_1w_pct": 3.2,
+          "change_ytd_pct": 15.0,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            165.83,
             162.85,
             162.59,
             166.49,
-            169.85
+            169.85,
+            171.13
           ],
           "ticker": "FANG",
           "name": "Direxion FANG+"
@@ -1063,181 +1063,181 @@
       "label": "Country ETFs",
       "rows": [
         {
-          "price": 88.63,
-          "prev_close": 88.37,
-          "change_1d_pct": 0.29,
-          "change_1w_pct": 2.02,
-          "change_ytd_pct": 10.01,
+          "price": 89.44,
+          "prev_close": 88.63,
+          "change_1d_pct": 0.91,
+          "change_1w_pct": 3.99,
+          "change_ytd_pct": 11.02,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            86.01,
             85.0,
             85.42,
             88.37,
-            88.63
+            88.63,
+            89.44
           ],
           "ticker": "EWJ",
           "name": "Japan (EWJ)"
         },
         {
-          "price": 30.6,
-          "prev_close": 30.43,
-          "change_1d_pct": 0.56,
-          "change_1w_pct": -0.89,
-          "change_ytd_pct": -21.11,
+          "price": 30.89,
+          "prev_close": 30.6,
+          "change_1d_pct": 0.95,
+          "change_1w_pct": 1.34,
+          "change_ytd_pct": -20.36,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            30.48,
             30.26,
             30.23,
             30.43,
-            30.6
+            30.6,
+            30.89
           ],
           "ticker": "FXI",
           "name": "China Large-Cap (FXI)"
         },
         {
-          "price": 29.68,
-          "prev_close": 29.6,
-          "change_1d_pct": 0.27,
-          "change_1w_pct": 1.44,
-          "change_ytd_pct": -3.82,
+          "price": 30.13,
+          "prev_close": 29.68,
+          "change_1d_pct": 1.52,
+          "change_1w_pct": 4.4,
+          "change_ytd_pct": -2.37,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            28.86,
             28.71,
             28.78,
             29.6,
-            29.68
+            29.68,
+            30.13
           ],
           "ticker": "EWZ",
           "name": "Brazil (EWZ)"
         },
         {
-          "price": 39.36,
-          "prev_close": 39.24,
-          "change_1d_pct": 0.31,
-          "change_1w_pct": -0.13,
-          "change_ytd_pct": -5.66,
+          "price": 39.96,
+          "prev_close": 39.36,
+          "change_1d_pct": 1.52,
+          "change_1w_pct": 1.99,
+          "change_ytd_pct": -4.23,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            39.18,
             38.84,
             38.7,
             39.24,
-            39.36
+            39.36,
+            39.96
           ],
           "ticker": "EWG",
           "name": "Germany (EWG)"
         },
         {
-          "price": 44.9,
-          "prev_close": 44.78,
-          "change_1d_pct": 0.27,
-          "change_1w_pct": -1.93,
-          "change_ytd_pct": 3.63,
+          "price": 45.32,
+          "prev_close": 44.9,
+          "change_1d_pct": 0.94,
+          "change_1w_pct": -0.2,
+          "change_ytd_pct": 4.6,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            45.41,
             44.72,
             44.24,
             44.78,
-            44.9
+            44.9,
+            45.32
           ],
           "ticker": "EWU",
           "name": "United Kingdom (EWU)"
         },
         {
-          "price": 125.38,
-          "prev_close": 128.78,
-          "change_1d_pct": -2.64,
-          "change_1w_pct": -0.47,
-          "change_ytd_pct": 38.64,
+          "price": 127.41,
+          "prev_close": 125.38,
+          "change_1d_pct": 1.62,
+          "change_1w_pct": 3.26,
+          "change_ytd_pct": 40.89,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            123.39,
             119.32,
             123.53,
             128.78,
-            125.38
+            125.38,
+            127.41
           ],
           "ticker": "EWY",
           "name": "South Korea (EWY)"
         },
         {
-          "price": 26.17,
-          "prev_close": 26.03,
-          "change_1d_pct": 0.54,
-          "change_1w_pct": -2.64,
-          "change_ytd_pct": 2.12,
+          "price": 26.48,
+          "prev_close": 26.17,
+          "change_1d_pct": 1.18,
+          "change_1w_pct": 0.76,
+          "change_ytd_pct": 3.33,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            26.28,
             25.95,
             25.6,
             26.03,
-            26.17
+            26.17,
+            26.48
           ],
           "ticker": "EWA",
           "name": "Australia (EWA)"
         },
         {
-          "price": 56.54,
-          "prev_close": 56.06,
-          "change_1d_pct": 0.86,
-          "change_1w_pct": -0.01,
-          "change_ytd_pct": 5.67,
+          "price": 56.96,
+          "prev_close": 56.54,
+          "change_1d_pct": 0.74,
+          "change_1w_pct": 1.99,
+          "change_ytd_pct": 6.46,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            55.85,
             55.63,
             55.44,
             56.06,
-            56.54
+            56.54,
+            56.96
           ],
           "ticker": "EWC",
           "name": "Canada (EWC)"
         },
         {
-          "price": 52.92,
-          "prev_close": 53.01,
-          "change_1d_pct": -0.17,
-          "change_1w_pct": -0.73,
-          "change_ytd_pct": -3.01,
+          "price": 52.64,
+          "prev_close": 52.92,
+          "change_1d_pct": -0.53,
+          "change_1w_pct": -1.24,
+          "change_ytd_pct": -3.52,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            53.3,
             53.23,
             52.8,
             53.01,
-            52.92
+            52.92,
+            52.64
           ],
           "ticker": "INDA",
           "name": "India (INDA)"
         },
         {
-          "price": 78.58,
-          "prev_close": 80.3,
-          "change_1d_pct": -2.14,
-          "change_1w_pct": 5.1,
-          "change_ytd_pct": 33.69,
+          "price": 79.14,
+          "prev_close": 78.58,
+          "change_1d_pct": 0.71,
+          "change_1w_pct": 8.24,
+          "change_ytd_pct": 34.64,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            73.12,
             70.92,
             75.35,
             80.3,
-            78.58
+            78.58,
+            79.14
           ],
           "ticker": "EWT",
           "name": "Taiwan (EWT)"
@@ -1248,109 +1248,109 @@
       "label": "My Watchlist",
       "rows": [
         {
-          "price": 141.22,
-          "prev_close": 137.77,
-          "change_1d_pct": 2.5,
-          "change_1w_pct": 10.73,
-          "change_ytd_pct": -24.93,
+          "price": 141.44,
+          "prev_close": 141.22,
+          "change_1d_pct": 0.16,
+          "change_1w_pct": 14.42,
+          "change_ytd_pct": -24.81,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            123.62,
             119.22,
             123.28,
             137.77,
-            141.22
+            141.22,
+            141.44
           ],
           "ticker": "NVDA",
           "name": "NVIDIA"
         },
         {
-          "price": 337.76,
-          "prev_close": 328.73,
-          "change_1d_pct": 2.75,
-          "change_1w_pct": -0.26,
-          "change_ytd_pct": 25.06,
+          "price": 342.01,
+          "prev_close": 337.76,
+          "change_1d_pct": 1.26,
+          "change_1w_pct": 2.81,
+          "change_ytd_pct": 26.64,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            332.67,
             327.68,
             326.57,
             328.73,
-            337.76
+            337.76,
+            342.01
           ],
           "ticker": "AAPL",
           "name": "Apple"
         },
         {
-          "price": 452.15,
-          "prev_close": 439.2,
-          "change_1d_pct": 2.95,
-          "change_1w_pct": 2.78,
-          "change_ytd_pct": -3.6,
+          "price": 458.76,
+          "prev_close": 452.15,
+          "change_1d_pct": 1.46,
+          "change_1w_pct": 7.14,
+          "change_ytd_pct": -2.19,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            428.19,
             422.28,
             422.29,
             439.2,
-            452.15
+            452.15,
+            458.76
           ],
           "ticker": "MSFT",
           "name": "Microsoft"
         },
         {
-          "price": 393.33,
-          "prev_close": 376.03,
-          "change_1d_pct": 4.6,
-          "change_1w_pct": 12.65,
-          "change_ytd_pct": -10.21,
+          "price": 391.54,
+          "prev_close": 393.33,
+          "change_1d_pct": -0.46,
+          "change_1w_pct": 7.99,
+          "change_ytd_pct": -10.62,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            362.57,
             366.18,
             363.56,
             376.03,
-            393.33
+            393.33,
+            391.54
           ],
           "ticker": "TSLA",
           "name": "Tesla"
         },
         {
-          "price": 712.46,
-          "prev_close": 703.8,
-          "change_1d_pct": 1.23,
-          "change_1w_pct": 3.73,
-          "change_ytd_pct": 9.91,
+          "price": 722.49,
+          "prev_close": 712.46,
+          "change_1d_pct": 1.41,
+          "change_1w_pct": 9.61,
+          "change_ytd_pct": 11.45,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            659.14,
             657.72,
             677.91,
             703.8,
-            712.46
+            712.46,
+            722.49
           ],
           "ticker": "META",
           "name": "Meta"
         },
         {
-          "price": 264.38,
-          "prev_close": 259.43,
-          "change_1d_pct": 1.91,
-          "change_1w_pct": 4.75,
-          "change_ytd_pct": 16.72,
+          "price": 269.62,
+          "prev_close": 264.38,
+          "change_1d_pct": 1.98,
+          "change_1w_pct": 6.45,
+          "change_ytd_pct": 19.04,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
-            253.28,
             250.87,
             250.29,
             259.43,
-            264.38
+            264.38,
+            269.62
           ],
           "ticker": "AMZN",
           "name": "Amazon"
@@ -1359,7 +1359,7 @@
     }
   },
   "breadth": {
-    "spx_vs_200ma_pct": -1.06,
-    "rsp_spy_spread_1w": -2.35
+    "spx_vs_200ma_pct": -0.45,
+    "rsp_spy_spread_1w": -2.65
   }
 }
