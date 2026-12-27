@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-26T12:02:52.445475+00:00",
+  "updated_at": "2026-12-27T12:16:58.448160+00:00",
   "sections": {
     "us_futures": {
       "label": "US Index Futures",
       "rows": [
         {
-          "price": 7494.25,
+          "price": 7490.25,
           "prev_close": 7441.5,
-          "change_1d_pct": 0.71,
-          "change_1w_pct": 4.14,
-          "change_ytd_pct": 8.6,
+          "change_1d_pct": 0.66,
+          "change_1w_pct": 4.09,
+          "change_ytd_pct": 8.55,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -17,17 +17,17 @@
             7414.75,
             7383.5,
             7441.5,
-            7494.25
+            7490.25
           ],
           "ticker": "ES=F",
           "name": "S&P 500 Futures"
         },
         {
-          "price": 28272.5,
+          "price": 28246.5,
           "prev_close": 28142.5,
-          "change_1d_pct": 0.46,
-          "change_1w_pct": 3.24,
-          "change_ytd_pct": 11.37,
+          "change_1d_pct": 0.37,
+          "change_1w_pct": 3.14,
+          "change_ytd_pct": 11.27,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -35,17 +35,17 @@
             28177.5,
             27814.5,
             28142.5,
-            28272.5
+            28246.5
           ],
           "ticker": "NQ=F",
           "name": "Nasdaq 100 Futures"
         },
         {
-          "price": 50880.0,
+          "price": 50857.0,
           "prev_close": 50484.0,
-          "change_1d_pct": 0.78,
-          "change_1w_pct": 3.9,
-          "change_ytd_pct": 4.66,
+          "change_1d_pct": 0.74,
+          "change_1w_pct": 3.85,
+          "change_ytd_pct": 4.61,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -53,17 +53,17 @@
             50207.0,
             50174.0,
             50484.0,
-            50880.0
+            50857.0
           ],
           "ticker": "YM=F",
           "name": "Dow Futures"
         },
         {
-          "price": 2719.5,
+          "price": 2718.5,
           "prev_close": 2709.1,
-          "change_1d_pct": 0.38,
-          "change_1w_pct": 1.83,
-          "change_ytd_pct": 7.81,
+          "change_1d_pct": 0.35,
+          "change_1w_pct": 1.79,
+          "change_ytd_pct": 7.77,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -71,7 +71,7 @@
             2717.1,
             2696.8,
             2709.1,
-            2719.5
+            2718.5
           ],
           "ticker": "RTY=F",
           "name": "Russell 2000 Futures"
@@ -159,55 +159,55 @@
       "label": "Crypto",
       "rows": [
         {
-          "price": 49222.85,
-          "prev_close": 49856.13,
-          "change_1d_pct": -1.27,
-          "change_1w_pct": 9.42,
-          "change_ytd_pct": -44.53,
-          "pct_from_52w_high": -43.16,
+          "price": 49867.05,
+          "prev_close": 49297.64,
+          "change_1d_pct": 1.16,
+          "change_1w_pct": 3.93,
+          "change_ytd_pct": -43.8,
+          "pct_from_52w_high": -42.42,
           "high_52w": 86602.91,
           "sparkline": [
-            47983.52,
             46998.79,
             49187.5,
             49856.13,
-            49222.85
+            49297.64,
+            49867.05
           ],
           "ticker": "BTC-USD",
           "name": "Bitcoin"
         },
         {
-          "price": 1572.34,
-          "prev_close": 1587.82,
-          "change_1d_pct": -0.98,
-          "change_1w_pct": 5.83,
-          "change_ytd_pct": -47.6,
-          "pct_from_52w_high": -43.37,
+          "price": 1595.87,
+          "prev_close": 1578.08,
+          "change_1d_pct": 1.13,
+          "change_1w_pct": 3.29,
+          "change_ytd_pct": -46.81,
+          "pct_from_52w_high": -42.52,
           "high_52w": 2776.47,
           "sparkline": [
-            1545.01,
             1524.11,
             1560.0,
             1587.82,
-            1572.34
+            1578.08,
+            1595.87
           ],
           "ticker": "ETH-USD",
           "name": "Ethereum"
         },
         {
-          "price": 59.97,
-          "prev_close": 61.36,
-          "change_1d_pct": -2.27,
-          "change_1w_pct": 3.38,
-          "change_ytd_pct": -52.69,
-          "pct_from_52w_high": -50.87,
+          "price": 60.41,
+          "prev_close": 59.93,
+          "change_1d_pct": 0.8,
+          "change_1w_pct": 0.0,
+          "change_ytd_pct": -52.34,
+          "pct_from_52w_high": -50.51,
           "high_52w": 122.06,
           "sparkline": [
-            60.41,
             59.15,
             61.26,
             61.36,
-            59.97
+            59.93,
+            60.41
           ],
           "ticker": "SOL-USD",
           "name": "Solana"
@@ -218,11 +218,11 @@
       "label": "Precious & Base Metals",
       "rows": [
         {
-          "price": 3646.7,
+          "price": 3651.5,
           "prev_close": 3618.6,
-          "change_1d_pct": 0.78,
-          "change_1w_pct": -2.35,
-          "change_ytd_pct": -15.77,
+          "change_1d_pct": 0.91,
+          "change_1w_pct": -2.23,
+          "change_ytd_pct": -15.66,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -230,17 +230,17 @@
             3635.9,
             3607.3,
             3618.6,
-            3646.7
+            3651.5
           ],
           "ticker": "GC=F",
           "name": "Gold"
         },
         {
-          "price": 42.42,
+          "price": 42.81,
           "prev_close": 41.46,
-          "change_1d_pct": 2.32,
-          "change_1w_pct": -2.07,
-          "change_ytd_pct": -39.87,
+          "change_1d_pct": 3.25,
+          "change_1w_pct": -1.18,
+          "change_ytd_pct": -39.32,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -248,17 +248,17 @@
             41.92,
             40.98,
             41.46,
-            42.42
+            42.81
           ],
           "ticker": "SI=F",
           "name": "Silver"
         },
         {
-          "price": 5.45,
+          "price": 5.51,
           "prev_close": 5.41,
-          "change_1d_pct": 0.81,
-          "change_1w_pct": 0.8,
-          "change_ytd_pct": -3.28,
+          "change_1d_pct": 1.88,
+          "change_1w_pct": 1.87,
+          "change_ytd_pct": -2.26,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -266,7 +266,7 @@
             5.42,
             5.39,
             5.41,
-            5.45
+            5.51
           ],
           "ticker": "HG=F",
           "name": "Copper"
@@ -277,11 +277,11 @@
       "label": "Energy Commodities",
       "rows": [
         {
-          "price": 80.93,
+          "price": 80.63,
           "prev_close": 81.29,
-          "change_1d_pct": -0.44,
-          "change_1w_pct": -0.71,
-          "change_ytd_pct": 41.19,
+          "change_1d_pct": -0.81,
+          "change_1w_pct": -1.08,
+          "change_ytd_pct": 40.67,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -289,17 +289,17 @@
             81.94,
             84.34,
             81.29,
-            80.93
+            80.63
           ],
           "ticker": "CL=F",
           "name": "Crude Oil (WTI)"
         },
         {
-          "price": 90.8,
+          "price": 87.94,
           "prev_close": 90.65,
-          "change_1d_pct": 0.17,
-          "change_1w_pct": 1.27,
-          "change_ytd_pct": 49.47,
+          "change_1d_pct": -2.99,
+          "change_1w_pct": -1.92,
+          "change_ytd_pct": 44.76,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -307,17 +307,17 @@
             90.61,
             93.9,
             90.65,
-            90.8
+            87.94
           ],
           "ticker": "BZ=F",
           "name": "Brent Crude"
         },
         {
-          "price": 3.44,
+          "price": 3.13,
           "prev_close": 3.54,
-          "change_1d_pct": -2.79,
-          "change_1w_pct": -4.52,
-          "change_ytd_pct": -4.81,
+          "change_1d_pct": -11.77,
+          "change_1w_pct": -13.34,
+          "change_ytd_pct": -13.6,
           "pct_from_52w_high": null,
           "high_52w": null,
           "sparkline": [
@@ -325,7 +325,7 @@
             3.5,
             3.58,
             3.54,
-            3.44
+            3.13
           ],
           "ticker": "NG=F",
           "name": "Natural Gas"
